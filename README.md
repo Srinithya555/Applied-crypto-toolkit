@@ -154,7 +154,7 @@ window is doing exactly this.
 - **Timing-unsafe comparison.** Covered honestly below, since the actual
   result was more interesting than I expected going in.
 
-## An honest finding about the timing-attack demo
+## Finding about the timing-attack demo
 
 While building `demonstrate_timing_unsafe_comparison()`, my first version
 (32-byte secret, single timing measurement) showed **no reliable
