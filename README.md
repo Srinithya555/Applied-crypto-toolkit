@@ -122,11 +122,7 @@ this actually gets handled in production systems — a JWT signing service
 publishing multiple key IDs in its JWKS endpoint during a rotation
 window is doing exactly this.
 
-## Common pitfalls — proven, not just described
-
-Anyone can write "don't reuse a nonce" or "don't use MD5 for passwords"
-in a README. What actually demonstrates understanding is showing *why*
-those things break, with working code:
+## Common pitfalls 
 
 - **ECB pattern leakage.** ECB mode encrypts each block of plaintext
   completely independently, with no relationship between blocks. That
